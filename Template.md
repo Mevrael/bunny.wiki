@@ -143,7 +143,7 @@ Template.define('template_popup', {
 
 The third and last argument can be passed to Template.define() is object of template events. They can be used for example on template init or to modify data before rendering. To do so use:
 
-```
+```javascript
 Template.define(tpl_id, {}, {
    format_data: function(data) {
      data.name = data_first_name + ' ' + data.last_name;
