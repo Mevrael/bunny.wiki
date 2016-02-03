@@ -1,5 +1,10 @@
 
-[[basic usage]]
+1. [[Basic usage|Template#basic-usage]]
+2. [[Passing data to templates|Template#passing-data-to-templates]]
+3. [[Template as a table row and multiple insert|Template#template-as-a-table-row-and-multiple-insert]]
+4. [[Tree view and adjacency list|Template#tree-view-and-adjacency-list]]
+5. [[Template handlers|Template#template-handlers]]
+6. [[Template events, data parsing/escaping and transformation|Template#template-events-data-parsingescaping-and-transformation]]
 
 
 # Basic usage
