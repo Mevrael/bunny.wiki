@@ -98,7 +98,7 @@ var data_collection = [
   }
 ];
 
-Template.insert('template_user_row', data_collection, document.querySelector('.container_table'));
+Template.insertAll('template_user_row', data_collection, document.querySelector('.container_table'));
 ```
 
 # Tree view and adjacency list
@@ -147,7 +147,7 @@ The third and last argument can be passed to Template.define() is object of temp
 Template.define(tpl_id, {}, {
    format_data: function(data) {
      data.name = data_first_name + ' ' + data.last_name;
-     data.created_at = // modofied data.created_at with custom format, for example.
+     data.created_at = // modified data.created_at with custom format, for example.
      return data; // don't fortget to return modified data
    }
 });
