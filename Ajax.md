@@ -1,6 +1,6 @@
 #BunnyJS Ajax documentation
 
-BunnyJS Ajax is a Native lightweight JavaScript component for making HTTP (AJAX) requests. Source file is a simple wrapper around native XMLHttpRequest supporting submitting form, URL encoded data and source file is only 50 lines length.
+BunnyJS Ajax is a Native lightweight JavaScript component for making HTTP (AJAX) requests. Source file is a simple wrapper around native XMLHttpRequest supporting submitting forms and URL encoded data, and source file is only 50 lines big.
 
 ```javascript
 import { Ajax } from 'bunnyjs/src/bunny.ajax';
