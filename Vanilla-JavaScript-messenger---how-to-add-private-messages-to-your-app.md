@@ -1,12 +1,10 @@
-# Vanilla JavaScript messenger - how to add private messages to your app
-
 Today almost every app requires private message system and it takes weeks to make it.
 
 **Bunny Messenger** is a vanilla JavaScript (ES6) private messanger framework for browser. It allows to easily build custom messengers and style them in any way.
 
 All what you need is a back-end app or script with JSON API to get latest messages and create new ones. Probably you already have one or using any package. With Bunny Messenger focus only on your busines and app.
 
-## 1. Server requirements
+# 1. Server requirements
 
 There should be a way to get user authentication state from Server on client-side. For example, server can just render in response a JS variable or may be you have some component, AJAX calls for that.
 
@@ -18,7 +16,7 @@ Server should have 3 API methods:
 
 Server should check for authentication itself.
 
-### 1.1. read(senderId, page = 1) method JSON response:
+## 1.1. read(senderId, page = 1) method JSON response:
 
 First method should return data about the user (senderId) in `user` key and array of messages in `messages` key  **ordered by date created DESC** and limited to any number per page you want, 20, for example.
 
@@ -43,16 +41,16 @@ First method should return data about the user (senderId) in `user` key and arra
 }
 ```
 
-### 1.2. check(senderId, lastMessageId) JSON response:
+## 1.2. check(senderId, lastMessageId) JSON response:
 
 Second method should return only array of messages in same format as in previous **read()** method **but ordered by date created ASC** this time!
 
-### 1.3. create(receiverId, text) JSON response:
+## 1.3. create(receiverId, text) JSON response:
 
 Last POST method should return single message object and not an array:
 
 
-## 2. JavaScript requirements
+# 2. JavaScript requirements
 
 Now any model or state with AJAX calls required on client-side.
 
@@ -69,9 +67,9 @@ Create any JS object with next interface:
    - checks for new messages since last message each `MessengerConfig.checkForNewMessagesInterval` seconds (defaults to 30)
    - should return data same as read() but ordered by date created ASC not DESC
 
-## 3. Markup (HTML, CSS) requirements
+# 3. Markup (HTML, CSS) requirements
 
-### 3.1. Create container
+## 3.1. Create container
 Create a single container for private messages with `hidden` attribute and ID = `MessengerConfig.id` ("pm" by default),
 
 Container should have child elements:
@@ -104,7 +102,7 @@ Example:
 </div>
 ```
 
-### 3.2. Style container and each <message> as you want
+## 3.2. Style container and each `<message>` as you want
 
 Each **message** will have next markup:
 ```html
@@ -125,7 +123,7 @@ Each **message** will have next markup:
 
 **Time** will be added between messages within `<time></time>`
 
-## 4. Initializing Messenger
+# 4. Initializing Messenger
 
 Finally on DOM ready initialize a Messenger with `Messenger.init(Model, authCheck)`
 
