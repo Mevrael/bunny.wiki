@@ -69,7 +69,18 @@ Create any JS object with next interface:
 
 # 3. Markup (HTML, CSS) requirements
 
-## 3.1. Create container
+## 3.1. Add init attribute to all toggle buttons
+
+Add attribute `data-messenger="{userId}` to all elements which should trigger messenger on click.
+
+Usually they are "Send PM" buttons, profile pictures, etc.
+
+Attribute value should be a non-empty and contain an ID for second user. If auth user and second user are the same, then attribute should not be added.
+
+If there is DOM content loaded later and it is required to attach new events on new containers then `Messenger.initToggles(container)` can be used.
+
+## 3.2. Create container for Messenger window itself
+
 Create a single container for private messages with `hidden` attribute and ID = `MessengerConfig.id` ("pm" by default),
 
 Container should have child elements:
@@ -102,7 +113,7 @@ Example:
 </div>
 ```
 
-## 3.2. Style container and each `<message>` as you want
+## 3.3. Style container and each `<message>` as you want
 
 Each **message** will have next markup:
 ```html
